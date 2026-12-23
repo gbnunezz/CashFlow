@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CashFlow.Api/CashFlow.Api.csproj" Id="7f556c8a-3c9d-4fb8-9839-c073552f81b2" />
+    <Project Path="src/CashFlow.Application/CashFlow.Application.csproj" Id="dfb00a8e-7182-4021-b8d2-58f3c3553661" />
+    <Project Path="src/CashFlow.Communication/CashFlow.Communication.csproj" Id="0b5c8783-07e6-4037-8acb-9fb1fdacf575" />
+    <Project Path="src/CashFlow.Domain/CashFlow.Domain.csproj" Id="31aa3bf0-6c8b-4e36-a390-160965c317ea" />
+    <Project Path="src/CashFlow.Exception/CashFlow.Exception.csproj" Id="cfb8f3be-f83e-4c0a-8b6f-427902f2d4d8" />
+    <Project Path="src/CashFlow.Infrastructure/CashFlow.Infrastructure.csproj" Id="61eba04e-e7f4-4e30-a74b-361896d118c5" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/CommonTestUtilities/CommonTestUtilities.csproj" Id="099ae1fb-1ef0-4408-998e-86ed5d12b991" />
+    <Project Path="test/UseCase.Tests/UseCase.Tests.csproj" Id="8bd7db82-a966-454e-8bd7-c5026570726d" />
+    <Project Path="test/Validators.Tests/Validators.Tests.csproj" Id="5f6dee56-dec6-4667-b0b8-b8e5075c6529" />
+  </Folder>
+</Solution>
